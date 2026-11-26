@@ -1,13 +1,6 @@
-# Notes for port maintainer(s)
-#
-# Before copying package.json and package-lock.json to ${PKGJSONSDIR},
-# do the following steps:
-# 1. Remove "pnpm run -r sane-postinstall" from postinstall script in
-#    ${WRKSRC}/package.json
-
 PORTNAME=	element-desktop
 DISTVERSIONPREFIX=	v
-DISTVERSION=	1.12.35
+DISTVERSION=	1.12.36
 CATEGORIES=	net-im
 MASTER_SITES=	https://github.com/${GH_ACCOUNT}/${GH_PROJECT}/releases/download/${DISTVERSIONFULL}/:element_web
 DISTFILES=	element-${DISTVERSIONFULL}${EXTRACT_SUFX}:element_web
