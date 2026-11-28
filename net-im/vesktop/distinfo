@@ -1,9 +1,9 @@
-TIMESTAMP = 1795235815
+TIMESTAMP = 1795852378
 SHA256 (pnpm-12.21.0.tgz) = 3d3d074913c2a23329c947b72842ae16b3ea60c00a0ad80fe052431f156cd2ee
 SIZE (pnpm-12.21.0.tgz) = 1248266
 SHA256 (pnpm-exe.freebsd-x64-12.21.0.tgz) = 666dc6ec5c17427e34d0f208fbec7de310dde0095e7bb77117c4c334e79b0bc4
 SIZE (pnpm-exe.freebsd-x64-12.21.0.tgz) = 28330304
-SHA256 (vesktop-1.7.0-node-modules.tar.gz) = 363ff2954f0da64bb7ded0f087dd85b913efeeda9d57de8485d8c6d3aab87b58
-SIZE (vesktop-1.7.0-node-modules.tar.gz) = 56202841
-SHA256 (Vencord-Vesktop-v1.7.0_GH0.tar.gz) = f3feadb58133a6e4555eee878f7e1ce3128abc93ba5203ace18ceafd1856e4a4
-SIZE (Vencord-Vesktop-v1.7.0_GH0.tar.gz) = 3225834
+SHA256 (vesktop-1.7.2-node-modules.tar.gz) = 22eaa9132eb454e3deb7975a519b7c51c76064c04451dcab767a130f13f5db1d
+SIZE (vesktop-1.7.2-node-modules.tar.gz) = 56207718
+SHA256 (Vencord-Vesktop-v1.7.2_GH0.tar.gz) = 48f38100d7135626d880be366c126f26f9cfa81d3c266209c87d7f4de791ba66
+SIZE (Vencord-Vesktop-v1.7.2_GH0.tar.gz) = 3229387
