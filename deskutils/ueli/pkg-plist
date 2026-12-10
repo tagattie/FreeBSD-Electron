@@ -16,8 +16,8 @@ share/icons/hicolor/0x0/apps/ueli.png
 %%DATADIR%%/resources/app.asar.unpacked/node_modules/@img/sharp-freebsd-wasm32/package.json
 %%DATADIR%%/resources/app.asar.unpacked/node_modules/@img/sharp-wasm32/LICENSE
 %%DATADIR%%/resources/app.asar.unpacked/node_modules/@img/sharp-wasm32/index.cjs
-%%DATADIR%%/resources/app.asar.unpacked/node_modules/@img/sharp-wasm32/lib/sharp-wasm32-0.35.5.node.js
-%%DATADIR%%/resources/app.asar.unpacked/node_modules/@img/sharp-wasm32/lib/sharp-wasm32-0.35.5.node.wasm
+%%DATADIR%%/resources/app.asar.unpacked/node_modules/@img/sharp-wasm32/lib/sharp-wasm32-0.35.6.node.js
+%%DATADIR%%/resources/app.asar.unpacked/node_modules/@img/sharp-wasm32/lib/sharp-wasm32-0.35.6.node.wasm
 %%DATADIR%%/resources/app.asar.unpacked/node_modules/@img/sharp-wasm32/package.json
 %%DATADIR%%/resources/app.asar.unpacked/node_modules/@img/sharp-wasm32/versions.json
 %%DATADIR%%/resources/app.asar.unpacked/node_modules/better-sqlite3/LICENSE
@@ -87,6 +87,7 @@ share/icons/hicolor/0x0/apps/ueli.png
 %%DATADIR%%/resources/app.asar.unpacked/node_modules/better-sqlite3/src/util/custom-table.cpp
 %%DATADIR%%/resources/app.asar.unpacked/node_modules/better-sqlite3/src/util/data-converter.cpp
 %%DATADIR%%/resources/app.asar.unpacked/node_modules/better-sqlite3/src/util/data.cpp
+%%DATADIR%%/resources/app.asar.unpacked/node_modules/better-sqlite3/src/util/fd-vfs.cpp
 %%DATADIR%%/resources/app.asar.unpacked/node_modules/better-sqlite3/src/util/helpers.cpp
 %%DATADIR%%/resources/app.asar.unpacked/node_modules/better-sqlite3/src/util/macros.cpp
 %%DATADIR%%/resources/app.asar.unpacked/node_modules/better-sqlite3/src/util/query-macros.cpp
@@ -124,7 +125,7 @@ share/icons/hicolor/0x0/apps/ueli.png
 %%DATADIR%%/resources/app.asar.unpacked/node_modules/sharp/install/build.js
 %%DATADIR%%/resources/app.asar.unpacked/node_modules/sharp/node-addon-api/node_api.Makefile
 %%DATADIR%%/resources/app.asar.unpacked/node_modules/sharp/package.json
-%%DATADIR%%/resources/app.asar.unpacked/node_modules/sharp/src/build/Release/sharp-freebsd-x64-0.35.5.node
+%%DATADIR%%/resources/app.asar.unpacked/node_modules/sharp/src/build/Release/sharp-freebsd-x64-0.35.6.node
 %%DATADIR%%/resources/app.asar.unpacked/node_modules/sharp/src/common.h
 %%DATADIR%%/resources/app.asar.unpacked/node_modules/sharp/src/metadata.h
 %%DATADIR%%/resources/app.asar.unpacked/node_modules/sharp/src/operations.h

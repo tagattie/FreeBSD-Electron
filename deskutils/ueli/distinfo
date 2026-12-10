@@ -1,5 +1,5 @@
-TIMESTAMP = 1793443826
-SHA256 (ueli-9.29.1-node-modules.tar.gz) = 31b08e7a13dbc637cb4e1b0b0ef1cc33f5c4fd89709d328dc68019126c58eb7d
-SIZE (ueli-9.29.1-node-modules.tar.gz) = 130788664
-SHA256 (oliverschwendener-ueli-v9.29.1_GH0.tar.gz) = 7ffc3734130377e23a9da83f1ef7d1f3f2f5ccfbaa95508c22bc8fc8319e1042
-SIZE (oliverschwendener-ueli-v9.29.1_GH0.tar.gz) = 26666780
+TIMESTAMP = 1796905687
+SHA256 (ueli-9.29.2-node-modules.tar.gz) = f52c2c28180e20e06e732caf5cead875d73af0b35d8ec9fc247df1059b792209
+SIZE (ueli-9.29.2-node-modules.tar.gz) = 144332251
+SHA256 (oliverschwendener-ueli-v9.29.2_GH0.tar.gz) = bee06f1c737505ed559534aabacc512c94abe63eefb66da82ecddff65f1c10d3
+SIZE (oliverschwendener-ueli-v9.29.2_GH0.tar.gz) = 26669525

@@ -9,12 +9,13 @@
 
 PORTNAME=	ueli
 DISTVERSIONPREFIX=	v
-DISTVERSION=	9.29.1
+DISTVERSION=	9.29.2
 CATEGORIES=	deskutils
 
 MAINTAINER=	tagattie@FreeBSD.org
 COMMENT=	Cross-platform keystroke launcher
-WWW=		https://ueli.app/
+WWW=		https://ueli.app/ \
+		https://github.com/oliverschwendener/ueli
 
 LICENSE=	MIT
 LICENSE_FILE=	${WRKSRC}/LICENSE
@@ -26,6 +27,9 @@ USES=		electron:45 localbase:ldflags nodejs:24,build npm:npm \
 
 USE_GITHUB=	yes
 GH_ACCOUNT=	oliverschwendener
+
+GLIB_INCLUDES=	pkgconf --cflags glib-2.0
+CFLAGS=		${GLIB_INCLUDES:sh}
 
 BINARY_ALIAS=	python3=${PYTHON_CMD}
 SUB_FILES=	${PORTNAME}
