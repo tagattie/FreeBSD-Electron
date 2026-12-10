@@ -1,5 +1,5 @@
 PORTNAME=	rocketchat-desktop
-DISTVERSION=	4.19.4
+DISTVERSION=	4.19.5
 CATEGORIES=	net-im
 
 MAINTAINER=	tagattie@FreeBSD.org
