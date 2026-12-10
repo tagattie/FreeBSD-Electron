@@ -1,6 +1,6 @@
 PORTNAME=	superproductivity
 DISTVERSIONPREFIX=	v
-DISTVERSION=	20.1.0
+DISTVERSION=	20.3.2
 CATEGORIES=	deskutils
 
 MAINTAINER=	tagattie@FreeBSD.org

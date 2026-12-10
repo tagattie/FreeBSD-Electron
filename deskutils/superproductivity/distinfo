@@ -1,4 +1,4 @@
-TIMESTAMP = 1795523299
+TIMESTAMP = 1796901738
 SHA256 (rust/crates/bitflags-2.11.1.crate) = c4512299f36f043ab09a583e57bceb5a5aab7a73db1805848e8fef3c9e8c78b3
 SIZE (rust/crates/bitflags-2.11.1.crate) = 49082
 SHA256 (rust/crates/cc-1.2.60.crate) = 43c5703da9466b66a946814e1adf53ea2c90f10063b86290cc9eb67ce3478a20
@@ -45,7 +45,7 @@ SHA256 (rust/crates/windows-link-0.2.1.crate) = f0805222e57f7521d6a62e36fa9163bc
 SIZE (rust/crates/windows-link-0.2.1.crate) = 6133
 SHA256 (rust/crates/windows-sys-0.61.2.crate) = ae137229bcbd6cdf0f7b80a31df61766145077ddf49416a728b02cb3921ff3fc
 SIZE (rust/crates/windows-sys-0.61.2.crate) = 2517186
-SHA256 (superproductivity-20.1.0-node-modules.tar.gz) = e9906c04fcafeffa87ec2ef501087eac8cc54744fafc74cd82816dfa7e78c79f
-SIZE (superproductivity-20.1.0-node-modules.tar.gz) = 222495767
-SHA256 (super-productivity-super-productivity-v20.1.0_GH0.tar.gz) = 040f39f7dc2ef57b43bbf72375f4346ba46556e65a0ff96594eddb7b65ac28e3
-SIZE (super-productivity-super-productivity-v20.1.0_GH0.tar.gz) = 28650560
+SHA256 (superproductivity-20.3.2-node-modules.tar.gz) = 58143c79cf1c00ae1cbfc56397d9c61fa46056d7f94c4afc4a277289160e3424
+SIZE (superproductivity-20.3.2-node-modules.tar.gz) = 224459045
+SHA256 (super-productivity-super-productivity-v20.3.2_GH0.tar.gz) = 2205056ff40a498d1a09b663dd2ef9e993725b1568042c0e4da9d058f12e98fe
+SIZE (super-productivity-super-productivity-v20.3.2_GH0.tar.gz) = 29070360

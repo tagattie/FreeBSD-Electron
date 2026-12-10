@@ -1,6 +1,6 @@
---- electron/indicator.ts.orig	2026-11-06 19:38:07 UTC
+--- electron/indicator.ts.orig	2026-12-06 11:57:15 UTC
 +++ electron/indicator.ts
-@@ -58,7 +58,7 @@ const IS_MAC = process.platform === 'darwin';
+@@ -67,7 +67,7 @@ const IS_MAC = process.platform === 'darwin';
  let _isListenersInitialized = false;
  
  const IS_MAC = process.platform === 'darwin';
