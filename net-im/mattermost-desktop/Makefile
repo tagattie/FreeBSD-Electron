@@ -1,6 +1,6 @@
 PORTNAME=	mattermost-desktop
 DISTVERSIONPREFIX=	v
-DISTVERSION=	6.4.0
+DISTVERSION=	6.4.1
 CATEGORIES=	net-im
 
 MAINTAINER=	tagattie@FreeBSD.org
@@ -28,7 +28,7 @@ OPTIONS_DEFINE=	DOCS
 USE_ELECTRON=	appbuilder rebuild build:builder
 
 # git ls-remote --tags https://github.com/mattermost/desktop 'refs/tags/${GH_TAGNAME}^{}'
-COMMIT_HASH=	8bc5c9cad01007142b1a851f59a18508aec0e4e9
+COMMIT_HASH=	da4add5615a9a35c19b54d1ed50d65b9b5de0a88
 
 post-patch:
 	@${REINPLACE_CMD} -e 's/%%COMMIT_HASH%%/${COMMIT_HASH}/' \
