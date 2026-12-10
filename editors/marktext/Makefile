@@ -1,6 +1,6 @@
 PORTNAME=	marktext
 DISTVERSIONPREFIX=	v
-DISTVERSION=	0.23.0
+DISTVERSION=	0.24.0
 CATEGORIES=	editors
 
 MAINTAINER=	tagattie@FreeBSD.org
@@ -14,7 +14,7 @@ BUILD_DEPENDS=	rg:textproc/ripgrep
 LIB_DEPENDS=	libpcre2-8.so:devel/pcre2 \
 		libsecret-1.so:security/libsecret
 
-USES=		gmake desktop-file-utils electron:42 gnome nodejs:24,build \
+USES=		gmake desktop-file-utils electron:45 gnome nodejs:24,build \
 		npm:pnpm pkgconfig python:build xorg
 
 USE_GITHUB=	yes

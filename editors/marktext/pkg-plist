@@ -11,7 +11,7 @@ share/icons/hicolor/64x64/apps/marktext.png
 %%DATADIR%%/resources/app-update.yml
 %%DATADIR%%/resources/app.asar
 %%DATADIR%%/resources/app.asar.unpacked/node_modules/ced/LICENSE
-%%DATADIR%%/resources/app.asar.unpacked/node_modules/ced/bin/freebsd-x64-146/ced.node
+%%DATADIR%%/resources/app.asar.unpacked/node_modules/ced/bin/freebsd-x64-150/ced.node
 %%DATADIR%%/resources/app.asar.unpacked/node_modules/ced/build/Release/ced.node
 %%DATADIR%%/resources/app.asar.unpacked/node_modules/ced/build/vendor/compact_enc_det/binding.Makefile
 %%DATADIR%%/resources/app.asar.unpacked/node_modules/ced/ced.cpp
@@ -35,7 +35,7 @@ share/icons/hicolor/64x64/apps/marktext.png
 %%DATADIR%%/resources/app.asar.unpacked/node_modules/font-list/libs/win32/index.js
 %%DATADIR%%/resources/app.asar.unpacked/node_modules/font-list/package.json
 %%DATADIR%%/resources/app.asar.unpacked/node_modules/keytar/LICENSE.md
-%%DATADIR%%/resources/app.asar.unpacked/node_modules/keytar/bin/freebsd-x64-146/keytar.node
+%%DATADIR%%/resources/app.asar.unpacked/node_modules/keytar/bin/freebsd-x64-150/keytar.node
 %%DATADIR%%/resources/app.asar.unpacked/node_modules/keytar/build/Release/keytar.node
 %%DATADIR%%/resources/app.asar.unpacked/node_modules/keytar/lib/keytar.js
 %%DATADIR%%/resources/app.asar.unpacked/node_modules/keytar/package.json
@@ -43,7 +43,7 @@ share/icons/hicolor/64x64/apps/marktext.png
 %%DATADIR%%/resources/app.asar.unpacked/node_modules/native-keymap/PoliCheckExclusions.xml
 %%DATADIR%%/resources/app.asar.unpacked/node_modules/native-keymap/SECURITY.md
 %%DATADIR%%/resources/app.asar.unpacked/node_modules/native-keymap/ThirdPartyNotices.txt
-%%DATADIR%%/resources/app.asar.unpacked/node_modules/native-keymap/bin/freebsd-x64-146/native-keymap.node
+%%DATADIR%%/resources/app.asar.unpacked/node_modules/native-keymap/bin/freebsd-x64-150/native-keymap.node
 %%DATADIR%%/resources/app.asar.unpacked/node_modules/native-keymap/build/Release/keymapping.node
 %%DATADIR%%/resources/app.asar.unpacked/node_modules/native-keymap/deps/chromium/dom_code_data.inc
 %%DATADIR%%/resources/app.asar.unpacked/node_modules/native-keymap/deps/chromium/keyboard_codes.h
@@ -65,9 +65,11 @@ share/icons/hicolor/64x64/apps/marktext.png
 %%DATADIR%%/resources/static/locales/en.min.json
 %%DATADIR%%/resources/static/locales/es.min.json
 %%DATADIR%%/resources/static/locales/fr.min.json
+%%DATADIR%%/resources/static/locales/it.min.json
 %%DATADIR%%/resources/static/locales/ja.min.json
 %%DATADIR%%/resources/static/locales/ko.min.json
 %%DATADIR%%/resources/static/locales/nl.min.json
+%%DATADIR%%/resources/static/locales/pl.min.json
 %%DATADIR%%/resources/static/locales/pt.min.json
 %%DATADIR%%/resources/static/locales/ru.min.json
 %%DATADIR%%/resources/static/locales/tr.min.json
