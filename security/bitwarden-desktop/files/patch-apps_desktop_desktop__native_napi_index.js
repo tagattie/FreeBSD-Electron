@@ -1,6 +1,6 @@
---- apps/desktop/desktop_native/napi/index.js.orig	2025-12-17 07:57:16 UTC
+--- apps/desktop/desktop_native/napi/index.js.orig	2026-12-08 21:20:29 UTC
 +++ apps/desktop/desktop_native/napi/index.js
-@@ -112,6 +112,24 @@ switch (platform) {
+@@ -90,6 +90,24 @@ switch (platform) {
          throw new Error(`Unsupported architecture on Linux: ${arch}`);
      }
      break;

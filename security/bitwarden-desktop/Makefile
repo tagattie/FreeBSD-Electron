@@ -1,11 +1,12 @@
 PORTNAME=	bitwarden-desktop
 DISTVERSIONPREFIX=	desktop-v
-DISTVERSION=	2026.11.0
+DISTVERSION=	2026.11.1
 CATEGORIES=	security
 
 MAINTAINER=	tagattie@FreeBSD.org
 COMMENT=	Bitwarden desktop application
-WWW=		https://bitwarden.com
+WWW=		https://bitwarden.com \
+		https://github.com/bitwarden/clients
 
 LICENSE=	BITWARDEN GPLv3
 LICENSE_COMB=	multi
@@ -17,7 +18,7 @@ LICENSE_PERMS_BITWARDEN=none
 LIB_DEPENDS=	libpcre2-8.so:devel/pcre2 \
 		libsecret-1.so:security/libsecret
 
-USES=		cargo electron:43 gmake gnome localbase:ldflags \
+USES=		cargo electron:45 gmake gnome localbase:ldflags \
 		nodejs:24,build npm:npm pkgconfig python:build xorg
 
 USE_GITHUB=	yes
