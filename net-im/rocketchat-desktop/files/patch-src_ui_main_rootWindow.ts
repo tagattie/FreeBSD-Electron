@@ -1,6 +1,6 @@
---- src/ui/main/rootWindow.ts.orig	2026-10-11 02:05:54 UTC
+--- src/ui/main/rootWindow.ts.orig	2026-12-13 21:41:34 UTC
 +++ src/ui/main/rootWindow.ts
-@@ -460,7 +460,7 @@ export const setupRootWindow = (): void => {
+@@ -475,7 +475,7 @@ export const setupRootWindow = (): void => {
            rootWindow.setFullScreen(false);
          }
  
@@ -9,7 +9,7 @@
            rootWindow.blur();
          }
  
-@@ -523,7 +523,7 @@ export const setupRootWindow = (): void => {
+@@ -538,7 +538,7 @@ export const setupRootWindow = (): void => {
      });
    });
  
@@ -18,7 +18,7 @@
      const selectRootWindowIcon = createStructuredSelector({
        globalBadge: selectGlobalBadge,
        rootWindowIcon: ({ rootWindowIcon }: RootState) => rootWindowIcon,
-@@ -547,7 +547,7 @@ export const setupRootWindow = (): void => {
+@@ -562,7 +562,7 @@ export const setupRootWindow = (): void => {
            const icon = nativeImage.createEmpty();
            const { scaleFactor } = screen.getPrimaryDisplay();
  

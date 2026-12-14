@@ -1,10 +1,11 @@
 PORTNAME=	rocketchat-desktop
-DISTVERSION=	4.19.5
+DISTVERSION=	4.20.0
 CATEGORIES=	net-im
 
 MAINTAINER=	tagattie@FreeBSD.org
 COMMENT=	Rocket.Chat desktop client
-WWW=		https://rocket.chat
+WWW=		https://rocket.chat \
+		https://github.com/RocketChat/Rocket.Chat.Electron
 
 LICENSE=	MIT
 LICENSE_FILE=	${WRKSRC}/LICENSE
