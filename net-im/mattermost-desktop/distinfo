@@ -1,5 +1,5 @@
-TIMESTAMP = 1796904722
-SHA256 (mattermost-desktop-6.4.1-node-modules.tar.gz) = c3be4e8afe24fc9fc46a0976ca338660dffd7401eb164aaf6b11585f62308304
-SIZE (mattermost-desktop-6.4.1-node-modules.tar.gz) = 163801263
-SHA256 (mattermost-desktop-v6.4.1_GH0.tar.gz) = ba1539484ec2d98c496c699d59a034ca440a7aa4b73601db1064cc6719317352
-SIZE (mattermost-desktop-v6.4.1_GH0.tar.gz) = 3822682
+TIMESTAMP = 1797249571
+SHA256 (mattermost-desktop-6.4.2-node-modules.tar.gz) = 72e3c31b44a82fa646bb348ba8a42c631fe7e976229a5c9bc349f68cd644372d
+SIZE (mattermost-desktop-6.4.2-node-modules.tar.gz) = 163801250
+SHA256 (mattermost-desktop-v6.4.2_GH0.tar.gz) = 20d13ea136da2599936431198d57d73dde716147efaa40943aa39ed03e14eac2
+SIZE (mattermost-desktop-v6.4.2_GH0.tar.gz) = 3825590

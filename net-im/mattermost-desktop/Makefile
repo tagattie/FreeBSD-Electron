@@ -1,11 +1,12 @@
 PORTNAME=	mattermost-desktop
 DISTVERSIONPREFIX=	v
-DISTVERSION=	6.4.1
+DISTVERSION=	6.4.2
 CATEGORIES=	net-im
 
 MAINTAINER=	tagattie@FreeBSD.org
 COMMENT=	Mattermost desktop application
-WWW=		https://mattermost.com
+WWW=		https://mattermost.com \
+		https://github.com/mattermost/desktop
 
 LICENSE=	APACHE20
 LICENSE_FILE=	${WRKSRC}/LICENSE.txt
@@ -28,7 +29,7 @@ OPTIONS_DEFINE=	DOCS
 USE_ELECTRON=	appbuilder rebuild build:builder
 
 # git ls-remote --tags https://github.com/mattermost/desktop 'refs/tags/${GH_TAGNAME}^{}'
-COMMIT_HASH=	da4add5615a9a35c19b54d1ed50d65b9b5de0a88
+COMMIT_HASH=	b5ec28a2031e94deea82a89190fae9e0d3467e1c
 
 post-patch:
 	@${REINPLACE_CMD} -e 's/%%COMMIT_HASH%%/${COMMIT_HASH}/' \
