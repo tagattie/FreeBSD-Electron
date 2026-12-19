@@ -182,10 +182,6 @@ post-extract:
 	@${ECHO_MSG} "===>  Moving prefetched node modules for app-clipper to ${WRKSRC}/packages/app-clipper/popup"
 	@${MV} ${WRKDIR}/node-modules-cache-app-clipper/node_modules \
 		${WRKSRC}/packages/app-clipper/popup
-	# Rename '@' character in file names with '_at_'
-	@for patch_file in `${FIND} ${WRKSRC}/.yarn/patches -type f -name '*@*'`; do \
-		${MV} $${patch_file} `${ECHO_CMD} $${patch_file} | ${SED} -e 's/@/_at_/g'`; \
-	done
 
 pre-patch:
 	# Prepare a placeholder for native node modules of sqlite-vec.
