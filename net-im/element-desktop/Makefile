@@ -1,6 +1,6 @@
 PORTNAME=	element-desktop
 DISTVERSIONPREFIX=	v
-DISTVERSION=	1.12.36
+DISTVERSION=	1.12.38
 CATEGORIES=	net-im
 MASTER_SITES=	https://github.com/${GH_ACCOUNT}/${GH_PROJECT}/releases/download/${DISTVERSIONFULL}/:element_web
 DISTFILES=	element-${DISTVERSIONFULL}${EXTRACT_SUFX}:element_web
@@ -19,7 +19,7 @@ BUILD_DEPENDS=	npm${NODEJS_SUFFIX}>0:www/npm${NODEJS_SUFFIX}
 LIB_DEPENDS=	libsqlcipher.so:databases/sqlcipher \
 		libsecret-1.so:security/libsecret
 
-USES=		cargo desktop-file-utils electron:44 gmake nodejs:24,build \
+USES=		cargo desktop-file-utils electron:45 gmake nodejs:24,build \
 		npm:pnpm pkgconfig python:build
 
 USE_GITHUB=	yes

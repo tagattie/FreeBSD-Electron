@@ -1,6 +1,6 @@
---- apps/desktop/src/store.ts.orig	2026-11-12 17:15:19 UTC
+--- apps/desktop/src/store.ts.orig	2026-12-17 13:30:20 UTC
 +++ apps/desktop/src/store.ts
-@@ -248,7 +248,7 @@ class Store extends ElectronStore<StoreData> {
+@@ -296,7 +296,7 @@ class Store extends ElectronStore<StoreData> {
          Store.internalInstance = store;
  
          if (
@@ -9,7 +9,7 @@
              (store.get("safeStorageBackendOverride") || store.get("safeStorageBackendMigrate"))
          ) {
              const backend = store.get("safeStorageBackend")!;
-@@ -358,7 +358,7 @@ class Store extends ElectronStore<StoreData> {
+@@ -406,7 +406,7 @@ class Store extends ElectronStore<StoreData> {
              return "plaintext";
          }
  
