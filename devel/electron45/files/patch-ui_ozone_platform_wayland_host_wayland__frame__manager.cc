@@ -63,3 +63,18 @@
            } else {
              frame->merged_release_fence_fd = std::move(fence);
            }
+@@ -1158,8 +1172,13 @@ void WaylandFrameManager::EvaluateShouldSkipFrameCallb
+   // [2] https://gitlab.gnome.org/GNOME/mutter/-/issues/3663.
+   // [3]
+   // https://gitlab.gnome.org/GNOME/mutter/-/merge_requests/3019/diffs#0d2bb2c9a5b108a9e8d01556d3f3bf5d3e4ecca2_115_117
++  //
++  // The same applies while a configure event is unacknowledged: mutter holds the
++  // frame callback back until it gets the acknowledgement, and that goes out
++  // with the next frame, so waiting for the callback would never end.
+   should_skip_frame_callbacks_ =
+-      video_capture_count_ > 0 && frame_callback_freeze_detected_;
++      (video_capture_count_ > 0 || window_->HasUnacknowledgedConfigure()) &&
++      frame_callback_freeze_detected_;
+ 
+   if (!prev_skip_frame_callbacks && should_skip_frame_callbacks_) {
+     DVLOG(1) << "surface=" << window_->root_surface()->get_surface_id()
