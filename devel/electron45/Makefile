@@ -86,7 +86,7 @@ TEST_DEPENDS=	git:devel/git \
 USES=		bison cargo compiler:c++17-lang cpe display:test gettext-tools \
 		gl gmake gnome go:no_targets iconv:wchar_t inotify jpeg \
 		localbase:ldflags ninja nodejs:24,build npm:yarn4 pkgconfig \
-		python:build,test qt:6 shebangfix tar:xz xorg
+		python:build,test shebangfix tar:xz xorg
 
 CPE_VENDOR=	electronjs
 USE_GITHUB=	nodefault
@@ -101,7 +101,6 @@ USE_GL=		gbm gl glesv2
 USE_GNOME=	atk cairo gdkpixbuf gtk30 libxml2 libxslt pango
 USE_XORG=	x11 xcb xcomposite xcursor xdamage xext xfixes xi xrandr \
 		xrender xscrnsaver xtst
-USE_QT=		base:build
 NPM_PREFETCH_ARCHS=	${ONLY_FOR_ARCHS}
 NPM_EXTRACT_WRKSRC=	${WRKDIR}/${PORTNAME}-${ELECTRON_VER}
 
@@ -135,7 +134,6 @@ GN_ARGS+=	clang_use_chrome_plugins=false \
 		fatal_linker_warnings=false \
 		icu_use_data_file=false \
 		is_clang=true \
-		moc_qt6_path="${QT_TOOLDIR}/moc" \
 		optimize_webui=true \
 		toolkit_views=true \
 		treat_warnings_as_errors=false \
@@ -146,8 +144,6 @@ GN_ARGS+=	clang_use_chrome_plugins=false \
 		use_lld=true \
 		use_partition_alloc=true \
 		use_partition_alloc_as_malloc=false \
-		use_qt5=false \
-		use_qt6=true \
 		use_sysroot=false \
 		use_system_freetype=false \
 		use_system_harfbuzz=true \
